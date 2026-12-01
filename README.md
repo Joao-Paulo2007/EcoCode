@@ -151,8 +151,6 @@ backend_ecocode.Tela  →  backend_ecocode.Service  →  backend_ecocode.Reposit
 
 ## Documentação
 
-<<<<<<< HEAD
 As decisões de arquitetura estão em [`docs/`](docs/README.md), no formato ADR. Lá está o histórico desde a versão 1.0 (tudo numa classe, lista em memória) até a versão atual em camadas com persistência em JSON. Para registrar uma nova decisão, use o [modelo de ADR](docs/ADR-template.md).
-=======
+
 As decisões de arquitetura estão em [`docs`](docs/README.md), no formato ADR. Lá está o histórico desde a versão 1.0 (tudo numa classe, lista em memória) até a versão atual em camadas com persistência em JSON. Para registrar uma nova decisão, use o [modelo de ADR](docs/ADR-template.md).
->>>>>>> 1039930fee32b33634c288d4d25011ad5fce7f1a
